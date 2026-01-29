@@ -1,0 +1,489 @@
+body {
+    background: #f5f7fb;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Sidebar */
+.menu-link.active {
+    background-color: #40515e;
+    color: #b9c2c7;
+    padding: 0.50rem;
+    border-radius: 12px;
+}
+
+.menu-link {
+    color: #93bcd9;
+    text-decoration: none;
+
+}
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: linear-gradient(180deg, #041931, #223a50);
+    color: white;
+    position: fixed;
+    padding: 20px;
+}
+
+.logo-paper-plane {
+    background-color: #f5f7fb;
+    color: #073d73;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    padding: 0.65rem;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    font-size: 22px;
+}
+
+.Wanderlust {
+    margin-top: 5px;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 32px;
+
+}
+
+.dvider {
+    border-bottom: 4px solid rgba(255, 255, 255, 0.856);
+    margin: 20px 0;
+    height: 13px;
+}
+
+.main-title {
+    font-size: 11px;
+    line-height: 18px;
+    font-weight: 600;
+    color: #4c88b1;
+}
+
+.Dashboard {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    margin-left: 3px;
+    color: #8fc4e7;
+    cursor: pointer;
+}
+
+.logo-dashboard {
+    transition: all 0.3s ease;
+}
+
+.logo-dashboard:hover {
+    background-color: #ffffff1f;
+    color: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    transform: translateX(6px);
+}
+
+.Explore-title {
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 600;
+    color: #4c88b1;
+    margin-top: 15px;
+}
+
+.logo-Holidays {
+    transition: all 0.3s ease;
+
+}
+
+.logo-Holidays:hover {
+    background-color: #ffffff1f;
+    color: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    transform: translateX(6px);
+}
+
+.Holidays {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    margin-left: 3px;
+    color: #8fc4e7;
+    cursor: pointer;
+
+}
+
+
+
+.Events {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    margin-left: 5px;
+    color: #8fc4e7;
+    cursor: pointer;
+}
+
+.Events-item {
+    transition: all 0.3s ease;
+
+}
+
+.Events-item:hover {
+    background-color: #ffffff1f;
+    color: #fff;
+    border-radius: 12px;
+    padding: 5px;
+    transform: translateX(6px);
+}
+
+.Weather-item {
+    transition: all 0.3s ease;
+}
+
+.Weather {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    margin-left: 3px;
+    color: #8fc4e7;
+    cursor: pointer;
+}
+
+.Weather-item:hover {
+    background-color: #ffffff1f;
+    color: #fff;
+    border-radius: 12px;
+    padding: 5px;
+    transform: translateX(6px);
+}
+
+.longWeekends-item {
+    transition: all 0.3s ease;
+}
+
+.longWeekends {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    margin-left: 3px;
+    color: #8fc4e7;
+    cursor: pointer;
+}
+
+.longWeekends-item:hover {
+    background-color: #ffffff1f;
+    color: #fff;
+    border-radius: 12px;
+    padding: 5px;
+    transform: translateX(6px);
+}
+
+.Travel-title {
+    font-size: 11px;
+    line-height: 18px;
+    font-weight: 600;
+    color: #4c88b1;
+}
+
+.logo-currency {
+    transition: all 0.3s ease;
+}
+
+.currency {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    margin-left: 3px;
+    color: #8fc4e7;
+    cursor: pointer;
+}
+
+.logo-currency:hover {
+    background-color: #ffffff1f;
+    color: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    transform: translateX(6px);
+}
+
+.logo-sunTimes {
+    transition: all 0.3s ease;
+}
+
+.sunTimes {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    margin-left: 3px;
+    color: #8fc4e7;
+    cursor: pointer;
+}
+
+.logo-sunTimes:hover {
+    background-color: #ffffff1f;
+    color: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    transform: translateX(6px);
+}
+
+
+.MyPlans {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    margin-left: 3px;
+    color: #8fc4e7;
+}
+
+.logo-user {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 0.70rem;
+    background-color: #f5f7fb;
+    color: #041931;
+    margin-top: 17px;
+    margin-right: 10px;
+}
+
+.Traveler {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.planningMode {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 19px;
+    color: #66a5cf;
+}
+
+.traveler {
+    background-color: #1f456b;
+    border-radius: 12px;
+    padding: 2px;
+    padding-left: 20px;
+    width: 100%;
+    border-top: 1px solid rgba(255, 255, 255, .15);
+}
+
+
+/* Middle page */
+
+.middlepage {
+    margin-left: 250px;
+    padding: 30px;
+}
+
+.Dashboard-middle,
+.currency,
+.Events,
+.Holidays,
+.longWeekends,
+.sunTimes,
+.Weather {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 29px;
+    color: #1e293b;
+}
+
+.Welcome-back {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 21px;
+    color: #7387a3;
+}
+
+.date-middle {
+    color: #566274;
+    font-size: 15px;
+    background-color: #e1e4e7;
+    padding: 2px 13px 2px 2px;
+    border-radius: 12px;
+
+}
+
+
+/* Cards */
+
+.card-box {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 110px;
+    border: 1px solid #e5e7eb;
+    transition: 0.3s;
+}
+
+.card-box:hover {
+    transform: translateY(-3px);
+}
+
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.firstCard-middle {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 28px;
+    color: rgb(30, 41, 59);
+    margin-top: 10px;
+}
+
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d1fae5;
+    padding-bottom: 5px;
+
+}
+
+.calender {
+    color: #059669;
+}
+
+.Second-Card-middle {
+    font-weight: 800;
+    font-style: 28px;
+    color: #1e293b;
+    padding-top: 10px;
+}
+
+.Star-Third-Card {
+    color: #d97706;
+    background-color: #fef3c7;
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 10px;
+    border-radius: 12px;
+    padding: 5px;
+}
+
+.Third-Card-middle {
+    font-weight: 800;
+    font-style: 28px;
+    color: #1e293b;
+    padding-top: 10px;
+}
+
+.Heart-Fourth-Card {
+    color: #dc2626;
+    background-color: #fee2e2;
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 10px;
+    border-radius: 12px;
+    padding: 5px;
+}
+
+.fourth-Card-middle {
+    font-weight: 800;
+    font-style: 28px;
+    color: #1e293b;
+    padding-top: 10px;
+}
+
+.Saved-Plans {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 21px;
+    color: #64748b;
+}
+
+.Events-Worldwide {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 15px;
+    color: rgb(100, 116, 139);
+}
+
+
+.Countries-Available,
+.HolidayCard,
+.form-label-Country,
+.form-label-City,
+.form-select {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 15px;
+    color: rgb(100, 116, 139);
+}
+
+
+/* Search */
+
+.search-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.Select-Destination {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 21px;
+    color: #1e293b;
+}
+
+.country-info-box {
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #94a3b8;
+    gap: 10px;
+}
+
+.country-info-box i {
+    font-size: 40px;
+}
+
+.Explore-Footer {
+    padding: 2px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    background-color: #084582;
+    border-radius: 20px;
+}
